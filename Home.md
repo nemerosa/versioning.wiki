@@ -1,1 +1,33 @@
-Welcome to the versioning wiki!
+## Documentation
+
+Main documentation is available in the [README](https://github.com/nemerosa/versioning/blob/master/README.md).
+
+## Change log
+
+### 1.2.0
+
+Features
+
+* [#15](https://github.com/nemerosa/versioning/issues/15) Include 'dirty tree' notation in generated version number
+* [#16](https://github.com/nemerosa/versioning/pull/16) Support for denoting dirty trees
+* [#2](https://github.com/nemerosa/versioning/issues/2) CI build
+* [#6](https://github.com/nemerosa/versioning/issues/6) Support for Subversion
+
+Enhancements
+
+* [#18](https://github.com/nemerosa/versioning/issues/18) SVN unit tests won't compile on Windows
+
+### 1.1.0
+
+Features
+
+* [#11](https://github.com/nemerosa/versioning/issues/11) Release process
+* [#6](https://github.com/nemerosa/versioning/issues/6) Support for Subversion
+
+Enhancements
+
+* [#14](https://github.com/nemerosa/versioning/issues/14) Adapt documentation for inclusion in Gradle plug-ins
+
+### 1.0.0
+
+Initial version
