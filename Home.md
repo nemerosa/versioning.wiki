@@ -4,6 +4,19 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 1.5.0
+
+Enhancements
+
+* [#21](https://github.com/nemerosa/versioning/issues/21) Format the version file so it is useable from bash
+* [#22](https://github.com/nemerosa/versioning/issues/22) SVN based versioning needs credentials
+
+### 1.4.0
+
+Enhancements
+
+* [#21](https://github.com/nemerosa/versioning/issues/21) Format the version file so it is useable from bash
+
 ### 1.3.0
 
 Enhancements
