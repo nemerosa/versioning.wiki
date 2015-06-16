@@ -4,6 +4,13 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 1.3.0
+
+Enhancements
+
+* [#19](https://github.com/nemerosa/versioning/issues/19) Auto tag untagged release branch as snapshot
+* [#20](https://github.com/nemerosa/versioning/issues/20) No version info reported for non-root projects builds.
+
 ### 1.2.0
 
 Features
