@@ -4,6 +4,12 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 1.5.1
+
+Bugs
+
+* [#23](https://github.com/nemerosa/versioning/issues/23) Next release is not computed correctly for SVN when having more than one tag
+
 ### 1.5.0
 
 Enhancements
