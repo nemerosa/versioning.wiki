@@ -4,6 +4,24 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 1.7.0
+
+Enhancements
+
+* [#27](https://github.com/nemerosa/versioning/issues/27) Use JGit/EGit or the gradle-git plugin instead of native Git
+
+### 1.6.2
+
+Enhancements
+
+* [#22](https://github.com/nemerosa/versioning/issues/22) SVN based versioning needs credentials
+* [#25](https://github.com/nemerosa/versioning/issues/25) Support for old Git versions
+* [#26](https://github.com/nemerosa/versioning/issues/26) Let me turn off unnecessary warning message
+
+Bugs
+
+* [#24](https://github.com/nemerosa/versioning/issues/24) Next version after x.10 is x.2 when it must be x.11
+
 ### 1.5.1
 
 Bugs
