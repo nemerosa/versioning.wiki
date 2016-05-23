@@ -4,6 +4,10 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 2.0.0
+
+No need any longer to have `git` or `svn` available on the PATH to use or even build the `versioning` plug-in.
+
 ### 1.7.0
 
 Enhancements
