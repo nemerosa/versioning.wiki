@@ -4,6 +4,10 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ## Change log
 
+### 3.0.0
+
+* #83 Upgrade of dependencies and JDK11 as a dependency
+
 ### 2.0.0
 
 No need any longer to have `git` or `svn` available on the PATH to use or even build the `versioning` plug-in.
