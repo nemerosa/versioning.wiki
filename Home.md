@@ -6,7 +6,7 @@ Main documentation is available in the [README](https://github.com/nemerosa/vers
 
 ### 3.0.0
 
-* #83 Upgrade of dependencies and JDK11 as a dependency
+* [#83](https://github.com/nemerosa/versioning/issues/83) Upgrade of dependencies and JDK11 as a dependency
 
 ### 2.0.0
 
